@@ -1,5 +1,5 @@
 <div align="center">
-  <h1 align="center">sky.<del>ssoma</del> ❤️</h1>
+  <h1 align="center">sky.<del>ssoma</del></h1>
 </div>
 
 <div align="center">
