@@ -9,7 +9,7 @@
         <h1>💫 About Me:</h1>
         <p align="left">
           🔭 Currently working on: HEAT<i>inc.</i> <br>
-          🌱 I’m currently learning: Cloud Infrastructure <br>
+          🌱 I’m currently working on: Wordpress <br>
           ⚡ Fun fact: I make music ❤️
         </p>
       </td>
