@@ -8,7 +8,7 @@
       <td style="padding: 0; width: 50%; vertical-align: top;">
         <h1>💫 About Me:</h1>
         <p align="left">
-          🔭 Currently working on: HEAT<i>inc.</i> <br>
+          🔭 Currently working on: HEAT<i>inc.</i>, Kita POS <br>
           🌱 I’m currently working on: Wordpress <br>
           ⚡ Fun fact: I make music ❤️
         </p>
